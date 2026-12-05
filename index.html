@@ -59,8 +59,8 @@
   }
   </script>
   
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind CSS compilado localmente (sin CDN = mucho más rápido) -->
+  <link rel="stylesheet" href="styles.css" />
   
   <!-- Google Fonts: Fraunces (Black Italic para encabezados) & Lora (Párrafos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,32 +68,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,800;1,9..144,900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   
   <!-- Font Awesome para íconos -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
-  <!-- Configuración personalizada de Tailwind -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            deepBlack: '#0D0D0D',
-            charcoal: '#1A1A1A',
-            emberOrange: '#C8281E',
-            emberHover: '#A61E16',
-            emberRed: '#A61E16',
-            warmPeach: '#F5C794',
-            pureWhite: '#FFFFFF',
-            softCream: '#F9F9F9',
-            mutedText: '#BDBDBD',
-          },
-          fontFamily: {
-            heading: ['"Fraunces"', 'Georgia', 'serif'],
-            body: ['"Lora"', 'Georgia', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     /* Fondo con textura sutil de carbón y brasa cálida */
