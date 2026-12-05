@@ -1,0 +1,5 @@
+# Tierra y Brasas - robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://tierra-y-brasas.vercel.app/sitemap.xml
