@@ -14,6 +14,9 @@
   <meta name="theme-color" content="#0D0D0D" />
   <link rel="canonical" href="https://tierra-y-brasas.vercel.app/" />
 
+  <!-- Precarga de la imagen principal del carrusel (mejora el LCP en móvil) -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1625937329935-287441889bce?auto=format&amp;fit=crop&amp;w=600&amp;q=70" fetchpriority="high" />
+
   <!-- Vista previa al compartir el enlace (WhatsApp y redes sociales) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tierra y Brasas" />
@@ -502,7 +505,7 @@
         targetProductId: "prod-1",
         description: "Trocitos crocantes de cerdo dorados al punto, servidos con arepa asada y ají casero.",
         price: "$18.000",
-        image: "https://images.unsplash.com/photo-1625937329935-287441889bce?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1625937329935-287441889bce?auto=format&fit=crop&w=600&q=70",
         fallback: "https://placehold.co/800x500/1A1A1A/F5C794?text=Chicharron+Carnudo"
       },
       {
@@ -512,7 +515,7 @@
         targetProductId: "prod-2",
         description: "Chorizos de cerdo curados artesanalmente, asados sobre brasas con limón y arepa.",
         price: "$13.000",
-        image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=70",
         fallback: "https://placehold.co/800x500/1A1A1A/F5C794?text=Chorizos+Artesanales"
       },
       {
@@ -522,7 +525,7 @@
         targetProductId: "prod-2",
         description: "Plátano verde crujiente bañado en hogao tradicional de tomate y cebolla larga.",
         price: "$12.000",
-        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=70",
         fallback: "https://placehold.co/800x500/1A1A1A/F5C794?text=Patacones+con+Hogao"
       },
       {
@@ -532,7 +535,7 @@
         targetProductId: null,
         description: "Masa de maíz dorada rellena de carne desmechada jugosa con especias y ají.",
         price: "$11.000",
-        image: "https://images.unsplash.com/photo-1619221882220-947b3d3c8861?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1619221882220-947b3d3c8861?auto=format&fit=crop&w=600&q=70",
         fallback: "https://placehold.co/800x500/1A1A1A/F5C794?text=Empanadas+Carne+Desmechada"
       },
       {
@@ -542,7 +545,7 @@
         targetProductId: "prod-10",
         description: "Plátano maduro caramelizado a la brasa relleno con queso campesino fundido.",
         price: "$10.500",
-        image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=70",
         fallback: "https://placehold.co/800x500/1A1A1A/F5C794?text=Maduro+Asado+con+Queso"
       }
     ];
@@ -558,7 +561,7 @@
             name: "Chicharrón Carnudo",
             price: 18000,
             description: "Trocitos crocantes de cerdo con arepa asada y ají.",
-            image: "https://images.unsplash.com/photo-1625937329935-287441889bce?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1625937329935-287441889bce?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Chicharron+Carnudo"
           },
           {
@@ -566,7 +569,7 @@
             name: "Chorizo a la Brasa",
             price: 13000,
             description: "Chorizo artesanal al carbón con patacón y hogao.",
-            image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Chorizo+a+la+Brasa"
           }
         ]
@@ -580,7 +583,7 @@
             name: "Punta de Anca (300g)",
             price: 38000,
             description: "Corte de res al carbón con papa criolla y ensalada.",
-            image: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Punta+de+Anca"
           },
           {
@@ -588,7 +591,7 @@
             name: "Churrasco (350g)",
             price: 42000,
             description: "Corte a la parrilla con mantequilla de ajo y yuca.",
-            image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Churrasco+350g"
           },
           {
@@ -596,7 +599,7 @@
             name: "Costillas BBQ (350g)",
             price: 36000,
             description: "Costillas de cerdo con salsa BBQ artesanal y papas.",
-            image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Costillas+BBQ"
           }
         ]
@@ -610,7 +613,7 @@
             name: "Sobrebarriga Criolla",
             price: 34000,
             description: "Carne en salsa criolla con arroz, papa y aguacate.",
-            image: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Sobrebarriga+Criolla"
           },
           {
@@ -618,7 +621,7 @@
             name: "Cazuela Tierra y Brasas",
             price: 32000,
             description: "Frijoles con chicharrón, chorizo, maduro y aguacate.",
-            image: "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Cazuela+Tierra+y+Brasas"
           }
         ]
@@ -632,7 +635,7 @@
             name: "Tabla Tierra y Brasas",
             price: 78000,
             description: "Carnes a la brasa, papa criolla, yuca y ají para 2 o 3 personas.",
-            image: "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Tabla+Tierra+y+Brasas"
           }
         ]
@@ -646,7 +649,7 @@
             name: "Papa Criolla",
             price: 8500,
             description: "Porción dorada con sal y hierbas.",
-            image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Papa+Criolla"
           },
           {
@@ -654,7 +657,7 @@
             name: "Arepa con Queso",
             price: 7500,
             description: "Arepa asada con queso campesino fundido.",
-            image: "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Arepa+con+Queso"
           }
         ]
@@ -668,7 +671,7 @@
             name: "Limonada de Panela",
             price: 8500,
             description: "Refrescante con limón y panela.",
-            image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Limonada+de+Panela"
           },
           {
@@ -676,7 +679,7 @@
             name: "Brevas con Arequipe",
             price: 11000,
             description: "Brevas en almíbar con arequipe y queso.",
-            image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=500&q=80",
+            image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=300&q=70",
             fallback: "https://placehold.co/400x300/1A1A1A/F5C794?text=Brevas+con+Arequipe"
           }
         ]
@@ -750,9 +753,10 @@
           <div class="md:col-span-5 h-44 sm:h-56 overflow-hidden relative bg-charcoal">
             <img src="${dish.image}"
                  alt="${dish.name}"
-                 width="800"
-                 height="500"
-                 loading="lazy"
+                 width="600"
+                 height="375"
+                 loading="${index === 0 ? 'eager' : 'lazy'}"
+                 fetchpriority="${index === 0 ? 'high' : 'auto'}"
                  decoding="async"
                  onerror="this.onerror=null;this.src='${dish.fallback}';"
                  class="w-full h-full object-cover object-center" />
@@ -914,8 +918,8 @@
                   <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-charcoal shrink-0 border border-white/10">
                     <img src="${item.image}"
                          alt="${item.name}"
-                         width="500"
-                         height="375"
+                         width="300"
+                         height="225"
                          loading="lazy"
                          decoding="async"
                          onerror="this.onerror=null;this.src='${item.fallback}';"
@@ -1047,8 +1051,8 @@
         <div class="bg-charcoal rounded-xl p-2.5 border border-white/10 flex items-center gap-2.5">
           <img src="${item.image}"
                alt="${item.name}"
-               width="500"
-               height="375"
+               width="300"
+               height="225"
                loading="lazy"
                decoding="async"
                onerror="this.onerror=null;this.src='${item.fallback}';"
